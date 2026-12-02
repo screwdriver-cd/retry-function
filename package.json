@@ -30,7 +30,7 @@
     "Tiffany Kyi <tiffanykyi@gmail.com>"
   ],
   "dependencies": {
-    "joi": "^17.13.3",
+    "joi": "^17.13.9",
     "retry": "^0.13.1"
   },
   "devDependencies": {
